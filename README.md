@@ -10,9 +10,9 @@
 
 ## Preview
 
-![brand-mark](brand-mark.svg)
+![promo-loop](promo-loop.gif)
 
-![favicon](favicon.svg)
+![promo-muse](promo-muse.svg)
 </div>
 ---
 
