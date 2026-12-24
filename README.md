@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Steam
-![MuseAi Steam hero banner](assets/hero.svg)
+
 
 > Muse Steam Tracker — a local, reporting-first tracker for the Fedpromptly Steam library: 243 games, 2,107 hours played.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
